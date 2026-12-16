@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html ng-app="app">
+
+<head>
+    <title>Simple Login Page</title>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+
+<body ng-controller="ctrl">
+
+    <h2>Login</h2>
+
+    <input ng-model="u" placeholder="Username">
+
+    <br><br>
+
+    <input ng-model="p" type="password" placeholder="Password">
+
+    <br><br>
+
+    <button ng-click="login()">Login</button>
+
+    <p>{{msg}}</p>
+
+    <script>
+        var app = angular.module("app", []);
+
+        app.controller("ctrl", function($scope) {
+
+            $scope.login = function() {
+
+                $scope.msg =
+                    ($scope.u == "sanjai" && $scope.p == "59")
+                    ? "Login Successful"
+                    : "Invalid Login";
+
+            };
+
+        });
+    </script>
+
+</body>
+</html>

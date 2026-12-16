@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>AngularJS SPA</title>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-route.min.js"></script>
+</head>
+
+<body>
+
+    <h2>My Application</h2>
+
+    <a href="#!/">Home</a> |
+    <a href="#!/about">About</a> |
+    <a href="#!/contact">Contact</a>
+
+    <div ng-view></div>
+
+    <script>
+        var app = angular.module("myApp", ["ngRoute"]);
+
+        app.config(function($routeProvider) {
+
+            $routeProvider
+                .when("/", {
+                    template: "<h2>Welcome Home</h2>"
+                })
+                .when("/about", {
+                    template: "<h2>About Page</h2>"
+                })
+                .when("/contact", {
+                    template: "<h2>Contact Us</h2>"
+                })
+                .otherwise({
+                    redirectTo: "/"
+                });
+
+        });
+    </script>
+
+</body>
+</html>

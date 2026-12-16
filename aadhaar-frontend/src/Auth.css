@@ -1,0 +1,143 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #102c54, #1769aa, #3498db);
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    background: #ffffff;
+    padding: 40px 35px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    animation: slideUp 0.5s ease;
+}
+
+.auth-card h2 {
+    text-align: center;
+    color: #123b70;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.auth-subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+/* Input fields */
+
+.auth-card input {
+    display: block;
+    width: 100%;
+    padding: 14px 15px;
+    margin-bottom: 18px;
+    border: 1px solid #d5deea;
+    border-radius: 9px;
+    font-size: 15px;
+
+    color: #222222 !important;
+    background-color: #ffffff !important;
+    caret-color: #1769aa;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+.auth-card input::placeholder {
+    color: #888888 !important;
+    opacity: 1;
+}
+
+.auth-card input:focus {
+    color: #222222 !important;
+    background: #ffffff !important;
+    border-color: #1769aa;
+    box-shadow: 0 0 0 4px rgba(23, 105, 170, 0.12);
+}
+
+/* Buttons */
+
+.auth-card button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #1769aa, #123b70);
+    color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-card button:hover {
+    background: linear-gradient(135deg, #104c80, #0c2850);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(23, 105, 170, 0.25);
+}
+
+/* Login and Register switch */
+
+.auth-switch {
+    text-align: center;
+    margin-top: 25px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.auth-switch button {
+    width: auto;
+    padding: 5px 8px;
+    background: transparent;
+    color: #1769aa;
+    font-weight: bold;
+    border: none;
+    box-shadow: none;
+}
+
+.auth-switch button:hover {
+    background: transparent;
+    color: #104c80;
+    text-decoration: underline;
+    transform: none;
+}
+
+/* Animation */
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile responsive */
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 30px 22px;
+    }
+
+    .auth-card h2 {
+        font-size: 24px;
+    }
+}
+
